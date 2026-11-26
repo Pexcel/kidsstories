@@ -2,6 +2,141 @@ import type { Video } from "@/types";
 
 export const bibleVideos: Video[] = [
 {
+  title: "Psalms Chapter 104",
+  image: "/banner.jpg",
+  link: "https://youtu.be/KY9yKZljwtQ?si=BP9tA0J-7IYVy_gU",
+  embed: "https://www.youtube.com/embed/KY9yKZljwtQ",
+  description:
+    "Psalm 104 is a magnificent song of praise celebrating God as Creator and Sustainer of the heavens, earth, animals and all living things.",
+  lesson:
+    "Creation reveals God's wisdom, power and care. We should praise Him and responsibly appreciate the world He has made.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 104,
+  passage: "Psalms 104",
+  passageReading:
+    "The psalm praises God for creating light, waters, mountains, plants, animals and the rhythms of life, declaring that the earth is full of His works and wisdom."
+},
+
+{
+  title: "Psalms Chapter 105",
+  image: "/banner.jpg",
+  link: "https://youtu.be/nlZVLdxBr-s?si=by1Y4fXWei9MtIJN",
+  embed: "https://www.youtube.com/embed/nlZVLdxBr-s",
+  description:
+    "Psalm 105 remembers God's faithfulness throughout Israel's history and calls His people to remember His wonderful works.",
+  lesson:
+    "Remembering what God has done strengthens faith. His promises remain dependable across generations.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 105,
+  passage: "Psalms 105",
+  passageReading:
+    "The psalm recalls God's covenant with Abraham, Joseph's journey, Israel's deliverance from Egypt and God's faithful guidance of His people."
+},
+
+{
+  title: "Psalms Chapter 106",
+  image: "/banner.jpg",
+  link: "https://youtu.be/rGYED86YoWo?si=iWd0mvQNjJ2fWK9Y",
+  embed: "https://www.youtube.com/embed/rGYED86YoWo",
+  description:
+    "Psalm 106 honestly remembers Israel's repeated failures while celebrating God's continuing mercy and faithfulness.",
+  lesson:
+    "Even when people fail repeatedly, God remains merciful. Confession, repentance and remembering His goodness lead us back to Him.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 106,
+  passage: "Psalms 106",
+  passageReading:
+    "The psalm confesses the sins of God's people throughout their history, remembers His repeated acts of mercy and ends with a prayer for salvation and restoration."
+},
+
+{
+  title: "Psalms Chapter 107",
+  image: "/banner.jpg",
+  link: "https://youtu.be/1yjX2SNNvg0?si=GwiBIYTgCinvd3oN",
+  embed: "https://www.youtube.com/embed/1yjX2SNNvg0",
+  description:
+    "Psalm 107 celebrates God's unfailing love by telling how He rescues people from wandering, captivity, sickness and dangerous storms.",
+  lesson:
+    "Whatever trouble you face, cry out to God. He hears, delivers and deserves our thanksgiving.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 107,
+  passage: "Psalms 107",
+  passageReading:
+    "The psalm describes different groups in distress who cry to the Lord and are delivered, repeatedly calling them to thank God for His goodness and wonderful works."
+},
+
+{
+  title: "Psalms Chapter 108",
+  image: "/banner.jpg",
+  link: "https://youtu.be/dnJ9KS4-IKE?si=jxh-NN8ysCcLKh6r",
+  embed: "https://www.youtube.com/embed/dnJ9KS4-IKE",
+  description:
+    "Psalm 108 is a confident song of praise and prayer that celebrates God's steadfast love while asking Him for help and victory.",
+  lesson:
+    "Keep your heart fixed on God. Praise Him confidently and depend on His help because human strength alone is not enough.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 108,
+  passage: "Psalms 108",
+  passageReading:
+    "David declares that his heart is steadfast, praises God for His mercy and truth, asks Him to save His people and expresses confidence that with God they will do valiantly."
+},
+
+{
+  title: "Psalms Chapter 109",
+  image: "/banner.jpg",
+  link: "https://youtu.be/lHeR7J9IEGI?si=1cf6lYnXgpwBQjMp",
+  embed: "https://www.youtube.com/embed/lHeR7J9IEGI",
+  description:
+    "Psalm 109 is a prayer from someone falsely accused and deeply wounded who brings his case before God and asks for divine justice.",
+  lesson:
+    "When people falsely accuse or mistreat you, take the matter to God rather than seeking revenge yourself.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 109,
+  passage: "Psalms 109",
+  passageReading:
+    "David describes false accusations and hostility, asks God to intervene with justice and ends by praising Him as the One who stands beside the needy."
+},
+
+{
+  title: "Psalms Chapter 110",
+  image: "/banner.jpg",
+  link: "https://youtu.be/qcZ0ePqpGK0?si=aRVwsaMH4N5UtuE6",
+  embed: "https://www.youtube.com/embed/qcZ0ePqpGK0",
+  description:
+    "Psalm 110 presents a victorious ruler appointed by God and speaks of an everlasting priesthood according to the order of Melchizedek.",
+  lesson:
+    "God's appointed King reigns with authority and victory. His purposes cannot be defeated.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 110,
+  passage: "Psalms 110",
+  passageReading:
+    "The psalm describes the Lord's chosen ruler seated in authority, ruling among enemies and serving as a priest forever according to the order of Melchizedek."
+},
+
+{
+  title: "Psalms Chapter 111",
+  image: "/banner.jpg",
+  link: "https://youtu.be/OenmaNTdxMQ?si=F52wdfMDS7FUHIF8",
+  embed: "https://www.youtube.com/embed/OenmaNTdxMQ",
+  description:
+    "Psalm 111 praises God for His wonderful works, righteousness, faithfulness, covenant and gracious provision.",
+  lesson:
+    "True wisdom begins with honoring God. Remember His works, obey His commands and praise Him for His faithfulness.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 111,
+  passage: "Psalms 111",
+  passageReading:
+    "The psalm praises God's great works, gracious provision, covenant faithfulness and trustworthy commands, ending with the declaration that the fear of the Lord is the beginning of wisdom."
+},
+  {
   title: "Psalms Chapter 103",
   image: "/banner.jpg",
   link: "https://youtu.be/h3KQyczKhaY",
