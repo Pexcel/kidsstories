@@ -4,7 +4,7 @@ export const bibleVideos: Video[] = [
 {
   title: "Psalms Chapter 117",
   image: "/banner.jpg",
-  link: "https://youtube.com/live/0dtR1f4or-g?feature=share",
+  link: "https://youtu.be/0dtR1f4or-g",
   embed: "https://www.youtube.com/embed/0dtR1f4or-g",
   description:
     "Psalm 117 is the shortest psalm, calling all nations and peoples to praise the Lord for His great mercy and everlasting truth.",
