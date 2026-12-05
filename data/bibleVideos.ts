@@ -69,6 +69,90 @@ export const bibleVideos: Video[] = [
     "The psalmist cries to the Lord for deliverance from lying lips and deceitful speech, describes living among people who love conflict and declares a personal desire for peace."
 },
   {
+  title: "Psalms Chapter 112",
+  image: "/banner.jpg",
+  link: "https://youtu.be/HV1Ts5VnzQI",
+  embed: "https://www.youtube.com/embed/HV1Ts5VnzQI",
+  description:
+    "Psalm 112 describes the blessings and stability of those who fear the Lord and delight in His commandments.",
+  lesson:
+    "A life that honors God produces courage, generosity, stability and confidence even during difficult times.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 112,
+  passage: "Psalms 112",
+  passageReading:
+    "The psalm describes the righteous person as blessed, generous, gracious and steadfast, with a heart that trusts in the Lord and is not afraid of bad news."
+},
+
+{
+  title: "Psalms Chapter 113",
+  image: "/banner.jpg",
+  link: "https://youtu.be/0KykV9thzDY",
+  embed: "https://www.youtube.com/embed/0KykV9thzDY",
+  description:
+    "Psalm 113 is a call to praise the Lord whose glory is above the heavens and who lifts the poor and needy.",
+  lesson:
+    "God is exalted above all, yet He cares deeply for people who feel low, forgotten or powerless.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 113,
+  passage: "Psalms 113",
+  passageReading:
+    "The psalm calls God's servants to praise His name from sunrise to sunset and celebrates how the exalted Lord lifts the poor from the dust and gives dignity to the needy."
+},
+
+{
+  title: "Psalms Chapter 114",
+  image: "/banner.jpg",
+  link: "https://youtu.be/bydP802hv_g",
+  embed: "https://www.youtube.com/embed/bydP802hv_g",
+  description:
+    "Psalm 114 remembers Israel's deliverance from Egypt and celebrates the awesome power of God's presence.",
+  lesson:
+    "When God moves, impossible obstacles can give way. His presence is greater than every barrier before His people.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 114,
+  passage: "Psalms 114",
+  passageReading:
+    "The psalm remembers Israel leaving Egypt, the sea fleeing, the Jordan turning back, mountains trembling and God bringing water from the rock."
+},
+
+{
+  title: "Psalms Chapter 115",
+  image: "/banner.jpg",
+  link: "https://youtu.be/kNKQSRdKDlY",
+  embed: "https://www.youtube.com/embed/kNKQSRdKDlY",
+  description:
+    "Psalm 115 gives glory to God alone, contrasts the living Lord with powerless idols and calls His people to trust Him.",
+  lesson:
+    "Do not place your trust in powerless substitutes. Trust the living God, who is our help and shield.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 115,
+  passage: "Psalms 115",
+  passageReading:
+    "The psalm gives glory to God's name, describes the helplessness of idols, calls Israel and all who fear the Lord to trust Him, and speaks blessings over His people."
+},
+
+{
+  title: "Psalms Chapter 116",
+  image: "/banner.jpg",
+  link: "https://youtu.be/rOoKctk9tbs",
+  embed: "https://www.youtube.com/embed/rOoKctk9tbs",
+  description:
+    "Psalm 116 is a personal testimony of gratitude from someone who cried to God in distress and experienced His deliverance.",
+  lesson:
+    "Because God hears prayer and delivers us, respond with gratitude, love, faithfulness and praise.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 116,
+  passage: "Psalms 116",
+  passageReading:
+    "The psalmist declares his love for the Lord because God heard his cry, remembers being delivered from death and trouble, and promises to give thanks and fulfill his vows before God's people."
+},
+  {
   title: "Psalms Chapter 104",
   image: "/banner.jpg",
   link: "https://youtu.be/KY9yKZljwtQ?si=BP9tA0J-7IYVy_gU",
