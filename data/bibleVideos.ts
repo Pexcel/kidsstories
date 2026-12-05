@@ -2,6 +2,73 @@ import type { Video } from "@/types";
 
 export const bibleVideos: Video[] = [
 {
+  title: "Psalms Chapter 117",
+  image: "/banner.jpg",
+  link: "https://youtube.com/live/0dtR1f4or-g?feature=share",
+  embed: "https://www.youtube.com/embed/0dtR1f4or-g",
+  description:
+    "Psalm 117 is the shortest psalm, calling all nations and peoples to praise the Lord for His great mercy and everlasting truth.",
+  lesson:
+    "Everyone has a reason to praise God because His mercy is great and His faithfulness lasts forever.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 117,
+  passage: "Psalms 117",
+  passageReading:
+    "The psalm invites all nations and peoples to praise the Lord because His merciful kindness is great toward us and His truth endures forever."
+},
+
+{
+  title: "Psalms Chapter 118",
+  image: "/banner.jpg",
+  link: "https://youtu.be/657QIJXDzVU",
+  embed: "https://www.youtube.com/embed/657QIJXDzVU",
+  description:
+    "Psalm 118 is a joyful testimony of God's enduring mercy, answered prayer, deliverance and victory.",
+  lesson:
+    "Trust God instead of depending on human strength. He can turn rejection into victory and give you a new reason to rejoice.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 118,
+  passage: "Psalms 118",
+  passageReading:
+    "The psalmist gives thanks for God's everlasting mercy, remembers deliverance from distress and enemies, celebrates the rejected stone becoming the chief cornerstone and declares, 'This is the day the Lord has made.'"
+},
+
+{
+  title: "Psalms Chapter 119",
+  image: "/banner.jpg",
+  link: "https://youtu.be/oItmQFY3Mq4",
+  embed: "https://www.youtube.com/embed/oItmQFY3Mq4",
+  description:
+    "Psalm 119 celebrates God's Word as a source of truth, wisdom, guidance, strength and hope for daily life.",
+  lesson:
+    "Love God's Word, learn it and allow it to guide your choices because His truth gives direction and strength.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 119,
+  passage: "Psalms 119",
+  passageReading:
+    "The psalm repeatedly expresses love for God's law, commandments and promises, asking Him for understanding, strength and guidance while declaring His Word to be a lamp for the path."
+},
+
+{
+  title: "Psalms Chapter 120",
+  image: "/banner.jpg",
+  link: "https://youtu.be/whsPnEXtqWU",
+  embed: "https://www.youtube.com/embed/whsPnEXtqWU",
+  description:
+    "Psalm 120 is a prayer for deliverance from lies, deceit and conflict while expressing a strong desire for peace.",
+  lesson:
+    "When surrounded by lies and conflict, cry to God for deliverance and continue choosing the way of peace.",
+  testament: "Old Testament",
+  book: "Psalms",
+  chapter: 120,
+  passage: "Psalms 120",
+  passageReading:
+    "The psalmist cries to the Lord for deliverance from lying lips and deceitful speech, describes living among people who love conflict and declares a personal desire for peace."
+},
+  {
   title: "Psalms Chapter 104",
   image: "/banner.jpg",
   link: "https://youtu.be/KY9yKZljwtQ?si=BP9tA0J-7IYVy_gU",
